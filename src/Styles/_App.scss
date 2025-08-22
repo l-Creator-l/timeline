@@ -1,0 +1,21 @@
+.App {
+
+	position: relative;
+	width: 1440px;
+	min-height: 100vh;
+	margin: auto;
+	padding-top: 170px;
+	border-left: 1px solid #E5E5E5;
+	border-right: 1px solid #E5E5E5;
+
+	@media (max-width: 1023px) {
+		width: auto;
+		padding-top: 120px;
+	}
+
+	@media (max-width: 767px) {
+		padding-top: 59px;
+		border: none;
+	}
+
+}

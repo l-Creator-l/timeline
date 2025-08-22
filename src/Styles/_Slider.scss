@@ -1,0 +1,134 @@
+.Slider {
+
+	position: relative;
+	top: 449px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+
+	@media (max-width: 1023px) {
+		top: 400px;
+	}
+
+	@media (max-width: 767px) {
+		position: absolute;
+		top: 340px;
+	}
+
+	.Slider__leftButton, .Slider__rightButton {
+
+		width: 40px;
+		height: 40px;
+		background-color: white;
+		border-radius: 50%;
+		box-shadow: 0 0 15px #3877ee1a;
+		cursor: pointer;
+		z-index: 10;
+
+		@media (max-width: 767px) {
+			display: none;
+		}
+
+	}
+
+	.swiper-button-prev::after, .swiper-button-next::after {
+		font-size: 10px;
+	}
+	
+	.Slider__leftButton {
+		margin-left: 10px;
+	}
+
+	.Slider__rightButton {
+		margin-right: 10px;
+	}
+
+	.Slider__hiddenButton {
+		display: none;
+	}
+
+	.Slider__pagination {
+		position: absolute;
+		top: 240px;
+		display: flex;
+		justify-content: center;
+	
+		.swiper-pagination-bullet {
+			width: 6px;
+			height: 6px;
+			background: #42567a;
+			opacity: 0.3;
+			margin: 0 8px;
+			transition: opacity 0.3s;
+
+			&-active {
+				opacity: 1;
+			}
+		}
+	}	  
+
+	.Slider__container {
+
+		width: 1280px;
+
+		@media (max-width: 1023px) {
+			width: 700px;
+		}
+
+		@media (max-width: 767px) {
+			width: 290px;
+			border-top: 1px solid #C7CDD9;
+		}
+
+		.Slider__card {
+
+			width: 400px;
+
+			@media (max-width: 1023px) {
+				width: 330px;
+			}
+
+			@media (max-width: 767px) {
+				width: 250px;
+				padding-top: 20px;
+			}
+
+			.Slider__year {
+
+				font-family: 'Bebas Neue';
+				font-size: 25px;
+				color: #3877EE;
+
+				@media (max-width: 767px) {
+					font-size: 16px;
+				}
+
+			}
+
+			.Slider__text {
+
+				width: 380px;
+				margin-top: 15px;
+				font-size: 20px;
+				color: #42567A;
+
+				@media (max-width: 1023px) {
+					width: 330px;
+					margin-top: 10px;
+					font-size: 18px;
+				}
+
+				@media (max-width: 767px) {
+					width: 250px;
+					font-size: 14px;
+					line-height: 145%;
+				}
+
+			}
+
+		}
+
+	}
+
+}
